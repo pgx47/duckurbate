@@ -29,7 +29,7 @@ Then install **DuckurbateProvider** — same live catalogs (all 4 sites) inside 
 
 ## DuckRoulette
 
-**https://roulette.duckurbate.xyz/** — random live cam roulette: each spin drops you into a live room from Chaturbate, Stripchat, BongaCams & CAM4. HD, instant zap, taste-tuned by your likes, no signup. Installable as a PWA.
+**https://duckroulette.com/** — random live cam roulette: each spin drops you into a live room from Chaturbate, Stripchat, BongaCams & CAM4. HD, instant zap, taste-tuned by your likes, no signup. Installable as a PWA.
 
 ![Duckurbate](https://duckurbate.xyz/rl-banner.webp)
 
